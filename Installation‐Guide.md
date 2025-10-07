@@ -1,29 +1,27 @@
-# ⚙️ Installation Guide
-
-Follow these steps to install and run the Data Science Research Tool locally.
-
----
-
-## 1️⃣ Clone the Repository
+### 1️⃣ Clone the repository
 ```bash
 git clone https://github.com/your-username/data-science-research-tool.git
 cd data-science-research-tool
-2️⃣ Create a Virtual Environment (Recommended)
+```
+
+### 2️⃣ Create a virtual environment (optional but recommended)
+```bash
 python -m venv venv
-source venv/bin/activate   # macOS/Linux
-venv\Scripts\activate      # Windows
-
-3️⃣ Install Dependencies
+source venv/bin/activate   # On macOS/Linux
+venv\Scripts\activate      # On Windows
+```
+### 3️⃣ Install dependencies
+```bash
 pip install -r requirements.txt
-
-4️⃣ Add Your OpenAI API Key
-
-Create a .env file in your project folder and add:
-
+```
+### 4️⃣ Add your OpenAI API key
+Create a .env file in the project root and add:
+```bash
 OPENAI_API_KEY=sk-your_api_key_here
+```
 
-5️⃣ Run the App
+### 5️⃣ Run the app
+```bash
 streamlit run app.py
-
-
-The app will launch in your browser (usually at http://localhost:8501).
+```
+Visit the link shown in your terminal (usually http://localhost:8501).
